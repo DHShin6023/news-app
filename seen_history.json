@@ -1,8 +1,4 @@
 {
-  "https://betanews.net/article/view/beta202612250001": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
-  },
   "https://betanews.net/article/view/beta202612250018": {
     "count": 1,
     "last": "2026-12-26T13:30:01Z"
@@ -14,18 +10,6 @@
   "https://biz.heraldcorp.com/article/10979901": {
     "count": 1,
     "last": "2026-12-25T14:56:56Z"
-  },
-  "https://coinreaders.com/281181": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
-  },
-  "https://coinreaders.com/281186": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
-  },
-  "https://coinreaders.com/281188": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
   },
   "https://coinreaders.com/281247": {
     "count": 1,
@@ -55,6 +39,18 @@
     "count": 1,
     "last": "2026-12-27T01:43:49Z"
   },
+  "https://coinreaders.com/281444": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
+  "https://coinreaders.com/281447": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
+  "https://coinreaders.com/281451": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
   "https://cstimes.com/news/articleView.html?idxno=733372": {
     "count": 1,
     "last": "2026-12-26T00:18:23Z"
@@ -63,6 +59,10 @@
     "count": 1,
     "last": "2026-12-26T00:18:23Z"
   },
+  "https://dt.co.kr/article/12102571": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
   "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01344806645682784": {
     "count": 1,
     "last": "2026-12-27T01:43:49Z"
@@ -70,10 +70,6 @@
   "https://ekn.kr/web/view.php?key=20261227026598291": {
     "count": 1,
     "last": "2026-12-27T01:43:49Z"
-  },
-  "https://etoday.co.kr/news/view/2664982": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
   },
   "https://etoday.co.kr/news/view/2665439": {
     "count": 1,
@@ -135,6 +131,10 @@
     "count": 1,
     "last": "2026-12-27T01:43:49Z"
   },
+  "https://m-economynews.com/news/article.html?no=74836": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
   "https://m-i.kr/news/articleView.html?idxno=2035165": {
     "count": 1,
     "last": "2026-12-27T01:43:49Z"
@@ -151,9 +151,13 @@
     "count": 1,
     "last": "2026-12-26T06:19:44Z"
   },
-  "https://news.bizwatch.co.kr/article/market/2026/12/18/0005": {
+  "https://mk.co.kr/article/12243636": {
     "count": 1,
-    "last": "2026-12-25T07:10:17Z"
+    "last": "2026-12-27T07:54:03Z"
+  },
+  "https://mk.co.kr/article/12243639": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
   },
   "https://news.bizwatch.co.kr/article/real_estate/2026/12/24/0038": {
     "count": 1,
@@ -231,6 +235,10 @@
     "count": 1,
     "last": "2026-12-27T01:43:49Z"
   },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWDlhdTZacEIyZWZVZ3M0Um96Vm5TeUEtS2tJZmwzbkJ1ZzR6UmVmRXk5MG5WeHg3TnQ0NEI5OXR6d1A0ZzZOdVVjSjlsRzZTalBqUEVWaDFkSWfSAWBBVV95cUxPWVJJbzYydVdSQlRvQkplR3hqRUEzUmsycnU0X21LWmx3VjhWNUY1WktyZ1dDbjRtN0c3NnFCSGVncFJrRFJNMXh5VTFqTFVteWtwUWkxSFZXSVI5WThjSFA": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLODFheGs0RGdZc2FrVFRycTROaUxCTEdmcUc1M3dBWTgxV1ZMb1R1MWtqdDhreTc0eFpJOVRna2JUaHhBRGNzR3lXMmNRcWpKMGpSWTMwSlpvNmvSAWBBVV95cUxON0Y2eHU1R2lRU0JFWkx2WTFKQnZ6dmtnYlpaaE9Xc1JPU0FpUmZORzU3S1JfZUk5TGdaQUM3NllhVFNIS0NBU29hMmlHbV9pZXc5S2g5RDROUm8zS1I0d2M": {
     "count": 1,
     "last": "2026-12-25T14:56:56Z"
@@ -255,21 +263,21 @@
     "count": 1,
     "last": "2026-12-26T00:18:23Z"
   },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LT3o0VjBqNV9CTE43OGRRbGNWdGVCelhzSnVnZUM0VFlCenlqOGRScXY5cVcxWWd3ME5rdnd3S3BoRlhzbG84TnA3RVBjVFNobVUwTkRXLW5Dd9IBX0FVX3lxTE9heUZJUGRxN1ZfWkYtZ1pnQmdJMC01MGYzYXZkemZOS1pXdGxjdWVoMWhUMW1DOXoyNWNiZVJfLW00VWliT3ZieldqNHRaRTZLbVN5NHBxRGtHaEEwc2NJ": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
-  },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdW9zbUZyeHk5bFI2MXBWYnAtd3p1eTNNeXk0SWl2RHhvZXFJWDVJam9GTmx2SVp4cmk5UXhPNU9BTVhNYWRCRlh6dmJLWW43TVh5enZsMC1iZ9IBX0FVX3lxTE56djIxZ3c3NVdJWTlCdGZ1cWZaV2dhemhzQzRfWUkxUGxTWFFaNzctRXo3clhvblNFMGE1SVNRZHB2Mm9QMUd3UUVoRTJFdGdld21vYWtsT3YxdTVJWmdN": {
     "count": 1,
     "last": "2026-12-25T20:20:17Z"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pbm81Q1p2ZjM5N3M0S1RBSDVadWJ5d2hxQmVUVkRfZExrT1lzbjdJY2xNQy1tNDdpSURtZVpzODJ1MUEwU0ZUWGhXWTM1TFJLd0JBRHA1WXNRQdIBX0FVX3lxTE90Tk9FMHU1QXg0cGRSeEFkSmk0X0hONGNBSDBobWlUQ2l5UGtsT0VUZzNReVRjSEp0elk4M2VGMGFVVDlSMFVjY2ZkV1lCc0NMcUxDaHY5NHY2aXNQT1lV": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
   },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw": {
     "count": 1,
     "last": "2026-12-26T18:15:44Z"
   },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXZXE2ZGx3bFl1QlJ3U3VpTTVWZ1RTTlZmVkxkOS1PZm81RmFZYlhjSGRmUkdPeTkyam1ya05WV3VlYzhUSnFNSk9CNjBlOXRuMUwyMk1UMWZpZ9IBX0FVX3lxTE00eEdfVXFocUxtdjZSXzNCYmFkeUNNc1NGUFJRbUJEWlBXZ2cyeTZLcVlCcmV0VHR1eXRzVUI2akIxekRfUENlN0lvaFBEcGRkUVA5dHBkQmNibm04b0RN": {
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UNm1XZ1ZwUGJGZ3BsZHVFWEduRUJtMXB4YVlwcHpiMTh4RWlJUUNZYlNsdlZhczlxVlBuYUh1MHpMS1FjdVg3TFczRUtYYkUxQW1FcWtQbHBOY1RQTUdB": {
     "count": 1,
-    "last": "2026-12-25T07:10:17Z"
+    "last": "2026-12-27T07:54:03Z"
   },
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vYmtiR3hVSWU5S28wbE5tVFFyTVBzSkJNSXI2dnBOem83XzhEWFZJNHFOUzlGcl9UNDMzRnI2QzRTNHNXU1prR1JJRFpGUFVadGNzUDRZNDh0VEJWbHhZ": {
     "count": 1,
@@ -279,17 +287,9 @@
     "count": 1,
     "last": "2026-12-26T18:15:44Z"
   },
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13ZHNjRGdTVEktaVlGVmNtNGIwN3Q0Q2xoMDVaMmhMUDdRcGFlMk1WdnU1TUVsb1BWc2hfb2pPVXE2am02OERreHExOWt4Wm53Q3Y2OU80QmZWSUJzWlIycA": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
-  },
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YUEpjLWk5Sy1rWHQ4VFNYRlhEc2lMeEY4QkEwNUJ5ZVNuSEllZ3pSMHR6eWhJaGlCekxjejY1YVl2eEEwYmNOajhGUWs2bTlVV050UVRLVlUzOUEtb3RkdQ": {
     "count": 1,
     "last": "2026-12-26T06:19:44Z"
-  },
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uWGxRSE45VmtocVFUOTlKalZXbXItOHVxdHlJb1J0Yjk5RXN6bmVpR2p0NFRlQTVaQ1lEZFl5V3hJdnp3T1dDNFV3TkRWVWxwd3RrT3VoaVB1R0hwZkRFSA": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
   },
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lSExVOWtvUDlMQWZYZ19XSlkweUkzams2cG5vcGZtdElJWnNEUzFXUXMwREQ4Sm9OWjB1WWVIVlR4a2dkTi1IcDNCSWl6MUYwM0NZTTdwaHZXNmNTdnFCa9IBZkFVX3lxTFB4OFdCNktQWWpKUUo0M2YtckRQQ1E2aTJ4Z0ZIaWNwamlacmNXdnJrMFlqeE9Fci1SREFRalh5S1EwWGIyTzd4aU55cnJ5dzVaX0NXYk9uQmhWOEhxdTlQazh3cmlUQQ": {
     "count": 1,
@@ -335,13 +335,13 @@
     "count": 1,
     "last": "2026-12-26T22:09:40Z"
   },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXQllESzNRcjI0X18xdFpZRXNBSUU0UkFyanoxWXkweXJJMGtBYkJ1RGlZYXhTZlFkX3lvcjhiN3JMMWl4eUx4ZWFBYTB3QmhsZ0VuNUxZSWY2QkNfbm5FdjU2VGl1d0E": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeHIyUDR0THZlNXhWaVN0SkUtQ1dGZXRvTTBIdUZQSTgtVDQwaUt0aUVzbXVxOTRQVzlmNUZMRGZyNkpMaDU3VUF5dll2a2o2a1l5VldhamdOanNYbGJqZ3MxSFVIdEU": {
     "count": 1,
     "last": "2026-12-26T00:18:23Z"
-  },
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BdFRCOHRZN0ZWdlVWNzVPcG81c04yX1kzWFJ0Zmd4WlRMb2JuZUtad1cxdGhhOTNEbDlHNFhUT085ZzFJV2Q1NjliRGZRT0NIcnR0UmxFbnMtVEUzZnBNOVRic2o": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
   },
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUXhkV3hDeTd2di1Za0txbndLTkJSMHNvY2FWUk5xcDlzRDdqckhSbFB3SVI4MUJMNzUtMzZuclFNZFkwZkpqc3gxQl9xWW5MYzREZHVDSDJlcno1UVkwUDA3WW8": {
     "count": 1,
@@ -375,9 +375,9 @@
     "count": 1,
     "last": "2026-12-27T01:43:49Z"
   },
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tdmVDdFBySGtreEpsazJERm5CNmROZWpXOW93WFRuV214dDZ6MUpTMFRQZzNfV1BRWWZaMi1jbzJncFVFd0M5c2xaWUVmV2tySHZuZHp4d0xuWjhLLWtXZ09rVURSZ1hfSWc": {
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE90cU5HN0FkMlQ0RFBuYzEzT2ltRWp4TkUyd2FGTUkyaDRzVVlpMWItck94Z2VWeGlrcldTQ1F5b0hJZUdCWTJRakFmRWVWdGhYVGFxZUhIVlo2Z3JXczFmUWdBbWw2enlEbVE": {
     "count": 1,
-    "last": "2026-12-25T07:10:17Z"
+    "last": "2026-12-27T07:54:03Z"
   },
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XSElfbzZGX2hKRjFoMF9qZ3dzY2ZrekRjRE1DVDJkZnJBT3d1Tkp0dEhQaUxWUlVfTmk0WHBCWS16QTJRQVlDNkVFajJyQ05OTm9XQl9xd2hLbWU0b19JWERMUmlxU1JocHhlXy1XWQ": {
     "count": 1,
@@ -391,10 +391,6 @@
     "count": 1,
     "last": "2026-12-26T06:19:44Z"
   },
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTFppUHBnelBVZGlDTVRLYzRxTVZmLVVweXR2b0oteWlnU01YZ2JKVVdiZ19FbEtFYXFtZExQeVdRNHBaNDVNaUVVWTlfTllSLVhIcjNmYUhMUkkyY0MyYVg3OHdxY0hOYTh2UWhvOUhPQzjSAXdBVV95cUxOV3JfOTZNWkhBVGFyS1R4eUpZQ0VOc19iVV9BdWp5bG9mSEM3SGNxQnMxTURUSGk2WDg5YVRPeWcxTHE0ZnA1UW5rRV94VzZ3OTEtYmhXWllnT1otMXRfX2tYdlUzUDV6RldaOEFTRGpHV1ZSNC1rYw": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
-  },
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRDRuNHFCb3dPV2FLWkd0SGhIYjJxZWdMOTNERlhvSTN1cDVpc3NxOFZva3JPSzZNX2FEdEZWOXhleEhqcTk5STlFV25ZZ1d0LWhkVVVHSjFkUEJCLWtCM1NQTG00Ung1UzVEd2xXUFZuLTjSAXdBVV95cUxOYmZXU0VycU1rZEZGWENfTDlpeUFEYmxidFh6dkhzSjVqNjEyWV9kb2tmeFYzNjJUNXpndG9pdEk1Wk1VWk1vR0NJZURXdlRaLTV3VGdYTm1fRjE2VG5fdUQ2VHFBd0tmUHBtdmJBcVpDTDBVa1NJaw": {
     "count": 1,
     "last": "2026-12-26T18:15:44Z"
@@ -402,10 +398,6 @@
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TQUlpdkFlbXpMR3Jmd2tWWUx5VllLRU1ST1RlSldOU005OTBlSkEyVTQzZENZd3ZkeklNZnRIX01VOWZaNjltZk0yWDNVeFZFcG1LZmVGUWQwOVhUY1NTRzdpbU1OaFJCRmZlWmc5TGpiRTDSAXdBVV95cUxOS0gyWFVEYjFMN2VJZXVXWTltNUJoUTF3cFZwd2FsUEFOM1RnSVNoaGdSUlFENWVyTFJvNnpQOW9Kel8yZEFkWFU1TkhibGhxY3VMNzJQWjJzM19nNUNRMmRQQmNGZldPelFZcTJVVkIxUmszSjBncw": {
     "count": 1,
     "last": "2026-12-25T20:20:17Z"
-  },
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9waVo0YmsyVnN1eDA3MEdWVURkeENoSjAzaFFqSlF0amg4MFhLU19qZGxRV28teGkwc1RxYXdRZzA1ZHFSWFZaRjc1UHZtczZROXluRUpIdmhJTFI0cy10elRhUVFDb25xVWpWM2wySGZBem_SAWZBVV95cUxQOGFyMDdIZXlBM1lTQ1BpS3hQRFJqSzJKV2hMc2ZWRWlEU3dESlFGSldhVXdHLTBvQ2tWckw1Q2NqLVI4Nlh0dENfU25LQ3d0dzFpQjNEV1NfWWtJbURQN3MtQjR2YWc": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
   },
   "https://news.google.com/rss/articles/CBMic0FVX3lxTFBveFFkSzQyTXUxUjFUYTNYZTR0X2IycGVObTExQVZldk9iYUlOUTNON2pxWDJiUWk5MXZwRng3anBYZUVKY1V1d3lhbmhLWTVjSXZuZVBVdkZqU3A2X0l6YkI0Q2d6TVpZbU11bDB0ZFlEb2PSAWZBVV95cUxQSlFLNThYQXhxZUNDUTAwME52TlczZ0ZuYUt0T2VjZHBYeWE5cmxBd19zR3VnaWNYUDVOODZhNjhtSFZaY3Z0SVltbDNFMW9wQVItTXBoWTZXdnAzRUU4dmltQUZvMWc": {
     "count": 1,
@@ -431,6 +423,14 @@
     "count": 1,
     "last": "2026-12-26T13:30:01Z"
   },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LM004bl94emdqdGxpZlc5VVlUZ2FsUWRoMllfZlJSc2FDRzBYMzBKYVZoV1FBQ1pnajNxeUR0Zlc2eXdTczFGclpzc2syMGtmTWRVUDZlRFRWanU0bmRWeGRlMHFNRDJ6Zm5ja0JwWG4wdUdNT2NN": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
   "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyeUY1c0xLOEJzOGN6NEEwZ0U2Y0puc2k3cjBsNWtmT1lRNnRENVpWaFlnWGVwcHV4YVVuU1hVUWVGdXJGb3lzaXpsQl9mdzZ0UjEtR1pFQVJpNWhuMmRpX2ljcFhJU0hmaFViejhBTEhGTDlfMDBN0gFmQVVfeXFMTWdKcFFqcksyTDdaY2xIQUQybmU3V1ZRUXYyay1pajdJckJQNHBJdVJRUzQ2OU5UMEZNU1BEQ1FZc0c0RGw5QWVHT05NWkpTY1dGbDhTOHZDYTdVS1pfYWdsemRvSTN3": {
     "count": 1,
     "last": "2026-12-26T00:18:23Z"
@@ -438,6 +438,10 @@
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EVVFuVEJ3RjZiMS1DaUhXUWQyOHZpZlhPVmhzMjA5UDRzMTN6X3YtT3R1cE40RXVKSFQ3bTc1eWd4V21ZSXprSHhzNHdndGZTeHhjZU5fdW1IZ3R3ZEV4Y3lHd3hCcDFaUnpXR3ZROEJpOXlj": {
     "count": 1,
     "last": "2026-12-26T00:18:23Z"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUVlGUHJoOEt5S3hQSURTOThyZUZjNFNZaHY3Wk1uOV9FMWR1OVpFeEN6VC1hWktaZ1BNWlBVRmhzN1NfSUNoU3BBd1hxalBVeFlYUU5iVkZkYll0NzNLbU9VTWZfbEZoa0Jaa3hULXdWdTFp": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
   },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE02bDV5b2NDSGgtRWRERVJJUUJockUtUDY5SWlHX1ZITU5makNZbFozWTc5ZjlMMzBXcEJ4c2ZxWFhWZHR5RFdMakxYc1lEMnFhUnE4NFBST1RZdjFRUjNCTEs5X2lENm1oM211WEIwZ1NNRDJkS1HSAXZBVV95cUxNUXBwTzhlamVtaEF4M042NjBaQ1UteFZmdFNuZkpyYzNOZlNxR2JCTEwwb3pqUzgwekkzdUJ3SDd4YVAxcFN5VTVHbmw1MG1tMEl6OXdZZkNLNVV0OXFaU09Oa3hIREMyalZiY2lULUswZzM5eVF3": {
     "count": 1,
@@ -454,10 +458,6 @@
   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMRVZxdFNScGV1bUw4SV9tU3dCUWtES1NMZUI2NXl2ZTZvbUczWkdMTXBsazdWR2dqVTNqVmNBcXNQVXIwQzVNdFMzcDZITF90UnEtVmZPQWJCWDFCa2dwZlljM0hHTk9uS1NBM1JxZnRjMVF0RUHSAXZBVV95cUxNSnozT1VGWjJPM0JiOEtyUzhnUkw1UGV5WnF5Zk96LW1tVjk4MTR1cGR1UURkSlh3TTQ5S3ZsMl8tRV96eVI0RTZzZ1FlVDNDNUkwV2RWNFF4cVVCZkkyRnhHOGhtRHhDdTlwR0JBWDFNSDhKOW53": {
     "count": 1,
     "last": "2026-12-25T14:56:56Z"
-  },
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRDlMdlBuM2dNeVVtaE0wNFpDYlh6U3BHeWRIRkRLRkRiUzEtNmRDYVMzRU5PYjFGbmQ1ZWplWXpCZjJuX1hadGpsREJtcU9Jd2J3S1ZtWER6aVNUUVZDRWczQ2NtXzJGcG1RdXFYdnN0cG0tSkxBVtIBeEFVX3lxTFBzYkZrazRTWmlacTJuQTlxd0JXdVFJVVhXMWEzX09qTVptNlhKdXVjdTAtV0tnam1kN0I0WW5NcFB1M09CdVVDd19XQkJlQnBlTlA4d2h6NzJNOVVueDBsdEJnazF1X2JYbGh6SllsQUFmN3cxV0E2QQ": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
   },
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc": {
     "count": 1,
@@ -547,10 +547,6 @@
     "count": 1,
     "last": "2026-12-25T14:56:56Z"
   },
-  "https://pointe.co.kr/news/articleView.html?idxno=89788": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
-  },
   "https://sedaily.com/article/20131154": {
     "count": 1,
     "last": "2026-12-26T06:19:44Z"
@@ -562,10 +558,6 @@
   "https://shindonga.donga.com/3/all/13/6513121/1": {
     "count": 1,
     "last": "2026-12-25T14:56:56Z"
-  },
-  "https://smedaily.co.kr/news/articleView.html?idxno=368068": {
-    "count": 1,
-    "last": "2026-12-25T07:10:17Z"
   },
   "https://straightnews.co.kr/news/articleView.html?idxno=318596": {
     "count": 1,
@@ -587,6 +579,10 @@
     "count": 1,
     "last": "2026-12-26T18:15:44Z"
   },
+  "https://thefairnews.co.kr/news/articleView.html?idxno=98963": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
+  },
   "https://tokenpost.kr/news/cryptocurrency/460506": {
     "count": 1,
     "last": "2026-12-26T00:18:23Z"
@@ -602,6 +598,10 @@
   "https://topstarnews.net/news/articleView.html?idxno=16309748": {
     "count": 1,
     "last": "2026-12-26T06:19:44Z"
+  },
+  "https://viva100.com/article/20261227500389": {
+    "count": 1,
+    "last": "2026-12-27T07:54:03Z"
   },
   "https://womaneconomy.co.kr/news/articleView.html?idxno=262766": {
     "count": 1,
